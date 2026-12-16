@@ -112,3 +112,5 @@ https://tracker.zhuqiy.com:443/announce
 
 https://tracker1.520.jp:443/announce
 
+https://tycho.sytes.net:443/announce
+
